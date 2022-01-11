@@ -1,1 +1,0 @@
-https://bcb420-2022.github.io/General_course_prep/wiki.html#copyright
