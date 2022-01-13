@@ -6,7 +6,7 @@ __NOTOC__
 * Email: sabbir.hossain@mail.utoronto.ca
 
 ==Journals==
-Journal 1: Account Set Up & Getting Started
+[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-1:-Account-Set-Up-&-Getting-Started Journal 1: Account Set Up & Getting Started]
 ==Assignments==
 
 
