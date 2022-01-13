@@ -5,16 +5,9 @@ __NOTOC__
 * Year: 4th
 * Email: sabbir.hossain@mail.utoronto.ca
 
-==Course Things==
+==Journals==
 
-===Journals===
-
-===Assignments===
-====Assignment 1====
-
-====Assignment 2====
-
-====Assignment 3====
+==Assignments==
 
 
 ==Resources==
