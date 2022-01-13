@@ -1,0 +1,3 @@
+The works on this page are licensed under the Creative Commons Attribution 4.0 International License,![](https://bcb420-2022.github.io/General_course_prep/images/cc_icon.png) [{CC BY 4.0}](https://creativecommons.org/licenses/by/4.0/) <br>
+[Other copyright information can be found here for the course.](https://bcb420-2022.github.io/General_course_prep/wiki.html#copyright) <br>
+Placeholder for overall references. Specific references will be made explicitly. 
