@@ -1,10 +1,17 @@
 Welcome to the Sabbir_Hossain Student Wiki! Hosted in GitHub! <br>
 
+==About Me==
 * Programs/Academics: Bioinformatics & Computational Biology Specialist, Immunology Minor, Undecided Second Minor
 * Year: 4th
 * Email: sabbir.hossain@mail.utoronto.ca
 
+==Course Things==
 
+===Journals===
+
+===Assignments===
+
+==Resources==
 
 
 
