@@ -7,8 +7,11 @@ __NOTOC__
 
 ==Journals==
 [https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-1:-Account-Set-Up-&-Getting-Started Journal 1: Account Set Up & Getting Started]
-==Assignments==
 
+==Assignments==
+Assignment 1
+Assignment 2
+Assignemtn 3
 
 ==Resources==
 
