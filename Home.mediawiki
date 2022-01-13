@@ -9,9 +9,9 @@ __NOTOC__
 [https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-1:-Account-Set-Up-&-Getting-Started Journal 1: Account Set Up & Getting Started]
 
 ==Assignments==
-Assignment 1
-Assignment 2
-Assignemtn 3
+Assignment 1 - Data set selection and initial Processing <br>
+Assignment 2 - Differential Gene expression and Preliminary ORA <br>
+Assignment 3 - Data set Pathway and Network Analysis
 
 ==Resources==
 
