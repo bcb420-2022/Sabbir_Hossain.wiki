@@ -11,6 +11,8 @@ Pretty straightforward in hindsight. Recall that there is a way to change the ed
 Successfully did the account set up for GitHub portion. That's why I am able to write this. 
 Link to my entry on the aggregate Student Wiki can be found [https://github.com/bcb420-2022/Student_Wiki/wiki#:~:text=bcb420%2D2022/Casey_Hon-,Sabbir%20Hossain,-https%3A//github.com here]
 
+Also added a footer with copyright information, in addition, had to look up how to display the little copyright picture, so I used the picture from the course material by "Inspecting it" and copying the link from this course GitHub repo and then inserting it as a Markdown.
+
 
 =Conclusion, Outlook, & Discussion=
 This was pretty interesting because I was not aware of the ability to change the edit mode until a little after I had started. Most of the time was taken or used up when I was clicking around trying to figure out how to actually make edits on different pages, wikis, and repos. This was by far the most challenging thing for me specifically because of the fact that I was not aware that I had to accept the email invitation to make edits to the repositories for the course individually.  
