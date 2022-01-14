@@ -20,3 +20,4 @@ This was pretty interesting because I was not aware of the ability to change the
 
 
 =References=
+Isserlin, M. (2022). BCB420 - Computational System Biology. Retrieved 14 January 2022, from https://bcb420-2022.github.io/General_course_prep/index.html#attributions
