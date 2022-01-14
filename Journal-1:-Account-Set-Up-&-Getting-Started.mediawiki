@@ -13,7 +13,10 @@ Link to my entry on the aggregate Student Wiki can be found [https://github.com/
 
 Also added a footer with copyright information, in addition, had to look up how to display the little copyright picture, so I used the picture from the course material by "Inspecting it" and copying the link from this course GitHub repo and then inserting it as a Markdown.
 
+I also didn't really know how to include the CC BY template to signify the CC BY 4.0 we are using in this course. After reading the discussion board and messing around with the editing language I found a really intuitive solution, just using the settings at the top of the textbox.
 
 =Conclusion, Outlook, & Discussion=
 This was pretty interesting because I was not aware of the ability to change the edit mode until a little after I had started. Most of the time was taken or used up when I was clicking around trying to figure out how to actually make edits on different pages, wikis, and repos. This was by far the most challenging thing for me specifically because of the fact that I was not aware that I had to accept the email invitation to make edits to the repositories for the course individually.  
+
+
 =References=
