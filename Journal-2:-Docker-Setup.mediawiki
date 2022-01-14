@@ -1,9 +1,18 @@
 =Objective=
+The objective of this journal entry is to document and reflect on the process during the installation and exploration process for the Docker software. 
+*Time Est.: 
+*Time Used: 
 
 =Progress & Notes=
 
+
+
 =Activates & Tasks=
 
+
+
 =Conclusion, Outlook, & Discussion=
+
+
 
 =References= 
