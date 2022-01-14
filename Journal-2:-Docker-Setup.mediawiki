@@ -1,6 +1,6 @@
 =Objective=
-The objective of this journal entry is to document and reflect on the process during the installation and exploration process for the Docker software. 
-*Time Est.: 
+The objective of this journal entry is to document and reflect on the process during the installation and exploration process for the Docker software. Understand and work through the process of installing the software that can be found [https://www.docker.com/products/docker-desktop here], then create a new image container from the BCB420 docker file.
+*Time Est.: 1 hr
 *Time Used: 
 
 =Progress & Notes=
@@ -8,7 +8,9 @@ The objective of this journal entry is to document and reflect on the process du
 
 
 =Activates & Tasks=
-
+*download and install docker
+*create a new image and container from the BCB420 docker file. 
+*document it
 
 
 =Conclusion, Outlook, & Discussion=
