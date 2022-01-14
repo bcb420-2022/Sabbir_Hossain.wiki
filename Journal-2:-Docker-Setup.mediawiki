@@ -18,3 +18,12 @@ I have it installed and it has the repository from docker, i.e. the docker image
 
 
 =References= 
+
+References
+Isserlin, R. (2022). Docker Hub. Retrieved 14 January 2022, from https://hub.docker.com/r/risserlin/bcb420-base-image
+
+Steipe, B., & Isserlin, R. (2022). BCB420 - Computational System Biology. Retrieved 14 January 2022, from https://bcb420-2022.github.io/General_course_prep/index.html#attributions
+
+Steipe, B., & Isserlin, R. (2022). BCB420 - Computational System Biology. Retrieved 14 January 2022, from https://bcb420-2022.github.io/R_basics/
+
+Steipe, B., & Isserlin, R. (2022). BCB420 - Computational System Biology. Retrieved 14 January 2022, from https://bcb420-2022.github.io/Bioinfo_Basics/
