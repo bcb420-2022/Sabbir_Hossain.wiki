@@ -1,4 +1,12 @@
 =Objective=
+The objective of this assignment is to learn how to choose datasets from GEO2R so that we may use them for analysis and processing as one would do in the field of bioinformatics. 
+
+<div class="time-estimate">
+Time est.: 5 h <br/>
+Time used: 0.5 h <br/>
+Date started: 2022/02/11
+Date completed: 2022/02/
+</div>
 
 =Progress & Notes=
 
