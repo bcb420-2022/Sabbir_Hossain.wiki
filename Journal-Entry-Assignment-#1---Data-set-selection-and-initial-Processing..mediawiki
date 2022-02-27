@@ -1,5 +1,5 @@
 =Objective=
-The objective of this assignment is to learn how to choose datasets from GEO2R so that we may use them for analysis and processing as one would do in the field of bioinformatics. 
+The objective of this assignment is to learn how to choose datasets from GEO2R so that we may use them for analysis and processing as one would do in the field of bioinformatics. After selecting this expression set, we are to retrieve it, map it, normalize it, and finally interpret it based on what we learned in class as well as throughout the assignment. 
 
 <div class="time-estimate">
 Time est.: 5 h <br/>
@@ -9,9 +9,12 @@ Date completed: 2022/02/
 </div>
 
 =Progress & Notes=
+I chose to do my assignment on this data set; [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE191034 GSE191034], '''Mitochondrial respiratory chain dysfunction alters ER sterol sensing and mevalonate pathway activity''' the paper of which can be found here at this link on [https://pubmed.ncbi.nlm.nih.gov/35101444/ PubMed] and its respective DOI: [https://doi.org/10.1016/j.jbc.2022.101652 10.1016/j.jbc.2022.101652]. 
+
+I manually chose this dataset by going on GEO [https://www.ncbi.nlm.nih.gov/geo/browse/?view=series here] and looking for a topic that interested me. Alternatively, I could have used the code provided in lecture 3 to use R to find a suitable dataset based on parameters that I wanted as well but I thought to try something different so that I could fully appreciate automation. 
 
 =Activates & Tasks=
-
+The assignment tasks and requirements can be found [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#select-an-expression-data-set here]
 =Conclusion, Outlook, & Discussion=
 
 =References= 
