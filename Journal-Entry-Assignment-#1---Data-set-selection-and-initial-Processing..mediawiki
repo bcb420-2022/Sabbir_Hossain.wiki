@@ -9,9 +9,11 @@ Date completed: 2022/02/
 </div>
 
 =Progress & Notes=
-I chose to do my assignment on this data set; [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193417 GSE193417], '''Lower Levels of GABAergic Function Markers in Corticotropin-Releasing Hormone-Expressing Neurons in the sgACC of Human Subjects With Depression''' the paper of which can be found here at this link on [https://www.frontiersin.org/articles/10.3389/fpsyt.2022.827972/full] and its respective DOI: [ https://doi.org/10.3389/fpsyt.2022.827972 10.1016/j.jbc.2022.101652]. 
+I chose to do my assignment on this data set; [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193417 GSE193417], with the accompanying paper titled '''Lower Levels of GABAergic Function Markers in Corticotropin-Releasing Hormone-Expressing Neurons in the sgACC of Human Subjects With Depression''' of which can be found here at this link on [https://www.frontiersin.org/articles/10.3389/fpsyt.2022.827972/full] and its respective DOI: [ https://doi.org/10.3389/fpsyt.2022.827972 10.1016/j.jbc.2022.101652]. 
 
-I manually chose this dataset by going on GEO [https://www.ncbi.nlm.nih.gov/geo/browse/?view=series here] and looking for a topic that interested me. Alternatively, I could have used the code provided in lecture 3 to use R to find a suitable dataset based on parameters that I wanted as well but I thought to try something different so that I could fully appreciate automation. 
+I manually chose this dataset by going on GEO [https://www.ncbi.nlm.nih.gov/geo/browse/?view=series here] and looking for a topic that interested me. Alternatively, I could have used the code provided in lecture 3 to use R to find a suitable dataset based on parameters that I wanted as well but I thought to try something different so that I could fully appreciate automation. I will however include a rough script that was adapted from the one provided in the lecture, as a means of communicating that I am able to interpret, understand, and modify the code. 
+
+I would like to point out that throughout the process of this assignment there were a few problems that I spent a lot of time trying to find the solution to. While most of the answers to these questions and methods were taken from and adapted from lectures, I had to use a number of online resources when I was unable to find a method that worked for my dataset. References to all these materials can be found at the end of this journal page as well as in the rnotebook for this assignment and its associated html file. 
 
 =Activates & Tasks=
 The assignment tasks and requirements can be found [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#select-an-expression-data-set here]
