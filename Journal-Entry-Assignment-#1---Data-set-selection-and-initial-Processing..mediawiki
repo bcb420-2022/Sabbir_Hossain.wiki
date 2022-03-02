@@ -5,7 +5,7 @@ The objective of this assignment is to learn how to choose datasets from GEO2R s
 Time est.: 5 h <br/>
 Time used: 0.5 h <br/>
 Date started: 2022/02/11 <br>
-Date completed: 2022/02/
+Date completed: 2022/03/01
 </div>
 
 =Progress & Notes=
