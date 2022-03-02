@@ -15,8 +15,16 @@ I manually chose this dataset by going on GEO [https://www.ncbi.nlm.nih.gov/geo/
 
 I would like to point out that throughout the process of this assignment there were a few problems that I spent a lot of time trying to find the solution to. While most of the answers to these questions and methods were taken from and adapted from lectures, I had to use a number of online resources when I was unable to find a method that worked for my dataset. References to all these materials can be found at the end of this journal page as well as in the rnotebook for this assignment and its associated html file. 
 
+I had the most trouble by far on making sure my data set would play nicely. Since it was an excl file and not a txt file it was already 
+
 =Activates & Tasks=
 The assignment tasks and requirements can be found [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#select-an-expression-data-set here]
 =Conclusion, Outlook, & Discussion=
-
+It was a really interesting paper and assignment. I think I have a lot to learn about the subsetting aspect of R and how to make it work for me so that I can be very efficient. 
 =References= 
+
+R programming for data science: https://bookdown.org/rdpeng/rprogdatascience/data-analysis-case-study-changes-in-fine-particle-air-pollution-in-the-u-s-.html
+
+Lecture modules: https://q.utoronto.ca/courses/248455/modules
+
+Oh, Hyunjung & Newton, Dwight & Lewis, David & Sibille, Etienne. (2022). Lower Levels of GABAergic Function Markers in Corticotropin-Releasing Hormone-Expressing Neurons in the sgACC of Human Subjects With Depression. Frontiers in Psychiatry. 13. 10.3389/fpsyt.2022.827972.
