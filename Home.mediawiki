@@ -6,9 +6,9 @@ __NOTOC__
 * Email: sabbir.hossain@mail.utoronto.ca
 
 ==Journals Entries==
-[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-1:-Account-Set-Up-&-Getting-Started Journal Entry 1: Account Set Up & Getting Started] /br
-[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-2:-Docker-Setup Journal Entry 2: Docker Set Up] /br
-[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Home/ Journal Entry 3: ] /br
+[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-1:-Account-Set-Up-&-Getting-Started Journal Entry 1: Account Set Up & Getting Started] <br>
+[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-2:-Docker-Setup Journal Entry 2: Docker Set Up] <br>
+[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Home/ Journal Entry 3: ] <br>
 
 ==Assignments==
 Assignment 1 - [https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-Assignment-%231---Data-set-selection-and-initial-Processing. Data set selection and initial Processing] <br>
