@@ -1,4 +1,5 @@
 =Objective=
+The objective of this assignment is to take the normalized expression data that was created in Assignment #1 and then rank genes according to the differential expression that was performed on the normalized expression data. Further more With that ranked list perform thresholded over-representation analysis(ORA) to highlight dominant genes/themes in the top set of genes for the dataset. 
 
 <div class="time-estimate">
 Time est.: 5 h <br/>
