@@ -21,20 +21,51 @@ After downloading, cleaning, and analyzing RNASeq data, we use the Benjamini-Hoc
 
 With this in mind, I created a volcano plot, MA plot, which has a very similar spread in terms of their data points. We can see that the genes that were expressed in a nice cluster. Then I ordered the datapoints of the top hits, i.e. for the genes as a heatmap. Those were values that were less than a threshold of p <0.05 as that seems to be the magic number. 
 
-I had a total of 608 genes after correction, 280 that were upregulated, and 328 of them were downregulated. 
+Now the heatmeat shows the cluster of the different genes being expressed and at what concentration for each sample. We can see that there is a pattern that emerges, as mentioned in the document. Those that are MDD affected have a distinct pattern where the top half of the heatmap is primarily purple, whilst the bottom half is primarily orange and vice versa for those in the control group. 
+
+So we can see here that the authors' method to determine significant genes and perform differential gene analysis differed from my approach as we used Over Expression Analysis (ORA). I had a total of 608 genes after correction for over-representation, 280 that were upregulated, and 328 of them were downregulated. 
 
 Gene enrichment analysis is performed with g:profiler, specifically gprofiler2. The authors of the paper used false discovery rate (FDR) correction using the fdrtool package, and differential expression significance was set at a 25% FDR rate, furthermore the pathway enrichment significance was set at p < 0.05. To identify biological pathways affected by MDD, Gene Set Enrichment Analysis (GSEA) was performed using the Wald statistic-ranked gene lists and EnrichmentMap gene-set database under their default parameters. 
 
-So we can see here that the authors' method to determine significant genes and perform differential gene analysis differed from my approach as we used Over Expression Analysis (ORA). 
+I chose to again use a p<0.05 as the value for the threshold as it seems to have been working really well this far, and the numbers were more or less the same as the authors, signifying that despite doing things in a different manner, the similar enough results support the ideas and methods that I am using to conduct this analysis. 
 
-
-
-
+After creating a list of upregulated, downregulated, and all regulated genes, I plotted them using a Manhattan plot, to see the grouping and clustering from the different gene annotation databases. Furthermore, the results returned from the annotation databases made a lot of sense, seeing as how the main idea of this paper was to test how cortisol affects sgACC and the related pathways. What this means is that the databases that returned results for my analysis and the genes in question had a direct relationship. We can see that the downregulated genes offered us the most information as they had the largest amount of hits, implicating that those who have MDD have had some sort of genetic contribution and thus causes them to be more susceptible to this disease. 
 
 =Conclusion, Outlook, & Discussion=
+
 I did not require to do any more threshold reduction as the number of genes that I had were somewhat reasonable. Furthermore, the authors of the paper (Hyunjung et. al., 2022) had similar differentially expressed genes. The authors of the paper identified 307 genes showing significant group differences 168 upregulated, 139 downregulated and gene sets were significantly altered in those with MDD, 528 gene sets, 267 upregulated, 261 downregulated. Comparatively, we can see how close these numbers are. The large difference of 838 genes being differentuially regualted and my 608 are most likely due to the fact that 
 
+The other paper that I mentioned in my document, also dealt with and support my claims and ideas of it being a significant conclusion. But even with the research, the results the implications and background reasoning persists, as genes encode for everything in us, and if genes malfunction or there is some sort of regulatory inconsistencies, therefore causing differential gene expression to also become inconsistent we deviate from the intended functions and behaviours in not only our cells but ourselves. So, with the link between those that suffer from MDD and those that do not suffer from MDD is defintely related to the genes in this case, and as the paper suggested. For more information refer to their [https://www.frontiersin.org/files/Articles/827972/fpsyt-13-827972-HTML/image_m/fpsyt-13-827972-t005.jpg Table 5] which shows the 24 edge case genes and their function and their regulation status. Some of the genes on this list also coincide with mine. 
+[https://www.uniprot.org/uniprot/P00395 MT-CO1] and the 6 downregulated genes [https://www.uniprot.org/uniprot/Q14393 GAS6], [https://www.uniprot.org/uniprot/Q567U6 CCDC93], [https://www.uniprot.org/uniprot/Q9UJH8 METRN], [https://www.uniprot.org/uniprot/P21675 TAF1], [https://www.uniprot.org/uniprot/O14976 GAK], [https://www.uniprot.org/uniprot/Q9Y5W5 WIF1].  
+
+In closing, I would like to say that more samples would have really been interesting to see, especially see if the heatmap colour pattern was more than a conincidence, as even though there are 6 samples for MDD and control, the authors themselves have mentioned that more samples could have lead toa  stronger conlcusion. 
 
 =References= 
 
-#Note that this is written in Markdown because it makes it easier to CV the template to Mediawiki edited pages. 
+1. Bonnin, S. (2022). 19.11 Volcano plots | Introduction to R. Biocorecrg.github.io. Retrieved 13 April 2022, from https://biocorecrg.github.io/CRG_RIntroduction/volcano-plots.html.
+
+2. Cotter, D., Mackay, D., Landau, S., Kerwin, R., & Everall, I. (2001). Reduced Glial Cell Density and Neuronal Size in the Anterior Cingulate Cortex in Major Depressive Disorder. Archives Of General Psychiatry, 58(6), 545. https://doi.org/10.1001/archpsyc.58.6.545
+
+3. Differential Expression with Limma-Voom. Ucdavis-bioinformatics-training.github.io. (2022). Retrieved 13 April 2022, from https://ucdavis-bioinformatics-training.github.io/2018-June-RNA-Seq-Workshop/thursday/DE.html.
+
+4. Duan, E. (2022). R|Py notes: Volcano plots with ggplot2. R|Py notes. Retrieved 13 April 2022, from https://erikaduan.github.io/posts/2021-01-02-volcano-plots-with-ggplot2/.
+
+5. Falcon, S., & Gentleman, R. (2006). Using GOstats to test gene lists for GO term association. Bioinformatics, 23(2), 257-258. https://doi.org/10.1093/bioinformatics/btl567
+
+6. Huang, D., Sherman, B., & Lempicki, R. (2008). Bioinformatics enrichment tools: paths toward the comprehensive functional analysis of large gene lists. Nucleic Acids Research, 37(1), 1-13. https://doi.org/10.1093/nar/gkn923
+
+7. Lin, L., & Sibille, E. (2013). Reduced brain somatostatin in mood disorders: a common pathophysiological substrate and drug target?. Frontiers In Pharmacology, 4. https://doi.org/10.3389/fphar.2013.00110
+
+8. Oh, H., Newton, D., Lewis, D., & Sibille, E. (2022). Lower Levels of GABAergic Function Markers in Corticotropin-Releasing Hormone-Expressing Neurons in the sgACC of Human Subjects With Depression. Frontiers In Psychiatry, 13. https://doi.org/10.3389/fpsyt.2022.827972
+
+9. Peng, R. (2022). R Programming for Data Science. Bookdown.org. Retrieved 13 April 2022, from https://bookdown.org/rdpeng/rprogdatascience/.
+
+10. Shelton, R., Claiborne, J., Sidoryk-Wegrzynowicz, M., Reddy, R., Aschner, M., Lewis, D., & Mirnics, K. (2010). Altered expression of genes involved in inflammation and apoptosis in frontal cortex in major depression. Molecular Psychiatry, 16(7), 751-762. https://doi.org/10.1038/mp.2010.52
+
+11. Steipe, B., & Isserlin, R. (2022). BCB420 - Computational System Biology. Bcb420-2022.github.io. Retrieved 13 April 2022, from https://bcb420-2022.github.io/General_course_prep/index.html#attributions.
+
+12. Steipe, B., & Isserlin, R. (2022). BCB420 - Computational System Biology. Bcb420-2022.github.io. Retrieved 13 April 2022, from https://bcb420-2022.github.io/R_basics/.
+
+13. Steipe, B., & Isserlin, R. (2022). BCB420 - Computational System Biology. Bcb420-2022.github.io. Retrieved 13 April 2022, from https://bcb420-2022.github.io/Bioinfo_Basics/.
+
+14. Lecture modules: https://q.utoronto.ca/courses/248455/modules
