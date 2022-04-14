@@ -1,1 +1,24 @@
+=Objective=
+
+<div class="time-estimate">
+Time est.: 5 h <br/>
+Time used: 0.5 h <br/>
+Date started: 2022/02/11
+Date completed: 2022/02/
+</div>
+
+=Activates & Tasks=
+Here is the link to the page with the tasks and outlines for this [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233 assignment]. 
+
+
 Here is the link to the dataset for this assignment that the analysis was performed on; [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193417 GSE193417], with the accompanying paper titled '''Lower Levels of GABAergic Function Markers in Corticotropin-Releasing Hormone-Expressing Neurons in the sgACC of Human Subjects With Depression''' of which can be found here at this link on [https://www.frontiersin.org/articles/10.3389/fpsyt.2022.827972/full] and its respective DOI: [ https://doi.org/10.3389/fpsyt.2022.827972 10.1016/j.jbc.2022.101652]. 
+
+=Progress & Notes=
+
+
+
+=Conclusion, Outlook, & Discussion=
+
+=References= 
+
+#Note that this is written in Markdown because it makes it easier to CV the template to Mediawiki edited pages. 
