@@ -14,7 +14,7 @@ The activities and tasks for the assignment can be found [https://github.com/bcb
 
 Note that the answers to these questions and requirements can be found in the matching headings of the HTML document for this assignment with a general idea and walkthrough of my thought process found below, in order of logical progression whilst working through the assignment. 
 
-Here is the link to the dataset for this assignment that the analysis was performed on; [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193417 GSE193417], with the accompanying paper titled '''Lower Levels of GABAergic Function Markers in Corticotropin-Releasing Hormone-Expressing Neurons in the sgACC of Human Subjects With Depression''' of which can be found here at this link on [https://www.frontiersin.org/articles/10.3389/fpsyt.2022.827972/full] and its respective DOI: [ https://doi.org/10.3389/fpsyt.2022.827972 10.1016/j.jbc.2022.101652]. 
+Here is the link to the dataset for this assignment that the analysis was performed on; [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193417 GSE193417], with the accompanying paper titled '''Lower Levels of GABAergic Function Markers in Corticotropin-Releasing Hormone-Expressing Neurons in the sgACC of Human Subjects With Depression''' of which can be found here at this link on [https://www.frontiersin.org/articles/10.3389/fpsyt.2022.827972/full here] and its respective DOI: [ https://doi.org/10.3389/fpsyt.2022.827972 10.1016/j.jbc.2022.101652]. 
 
 The procedure and general skeltal structure for this assignment is as follows:
 #Decide on a model design to be used for calculating differential expression
