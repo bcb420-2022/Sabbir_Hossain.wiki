@@ -1,5 +1,5 @@
 =Objective=
-The objective of this assignment is to continue with gene analysis
+The objective goal of this project is to continue with gene analysis while also incorporating gene network mapping and interactions. This means that the goal of this assignment is to rank genes based on differential expression using the normalized expression data generated in Assignment #1. Perform thresholded over-representation analysis (ORA) on the ranked list in Assignment #2 to reveal dominant genes/themes in the top set of genes. Using this data, attempt to figure out if there is a relationship between the genes and the diseases that they produce. Then check whether we can get the same, if not identical, results using non-threshold analysis, which would lead us to believe that there are genes responsible for the impacts of the impacted groups. We are more focused on the pathways that are being represented and their network interactions, so that is why we will be using Cytoscape + Enrichment Map to visualize our outputs. 
 
 <div class="time-estimate">
 Time est.: 8 h <br/>
