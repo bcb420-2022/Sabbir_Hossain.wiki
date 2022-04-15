@@ -1,4 +1,5 @@
 =Objective=
+The objective of this assignment is to continue with gene analysis
 
 <div class="time-estimate">
 Time est.: 8 h <br/>
