@@ -3,9 +3,9 @@ The objective of this assignment is to take the normalized expression data that 
 
 <div class="time-estimate">
 Time est.: 12 h <br/>
-Time used: 16 h <br/>
+Time used: 18 h <br/>
 Date started: 2022/03/10
-Date completed: 2022/04/13
+Date completed: 2022/04/16
 </div>
 
 
@@ -53,6 +53,8 @@ I did not require to do any more threshold reduction as the number of genes that
 
 The other paper that I mentioned in my document, also dealt with and support my claims and ideas of it being a significant conclusion. But even with the research, the results the implications and background reasoning persists, as genes encode for everything in us, and if genes malfunction or there is some sort of regulatory inconsistencies, therefore causing differential gene expression to also become inconsistent we deviate from the intended functions and behaviours in not only our cells but ourselves. So, with the link between those that suffer from MDD and those that do not suffer from MDD is defintely related to the genes in this case, and as the paper suggested. For more information refer to their [https://www.frontiersin.org/files/Articles/827972/fpsyt-13-827972-HTML/image_m/fpsyt-13-827972-t005.jpg Table 5] which shows the 24 edge case genes and their function and their regulation status. Some of the genes on this list also coincide with mine. 
 [https://www.uniprot.org/uniprot/P00395 MT-CO1] and the 6 downregulated genes [https://www.uniprot.org/uniprot/Q14393 GAS6], [https://www.uniprot.org/uniprot/Q567U6 CCDC93], [https://www.uniprot.org/uniprot/Q9UJH8 METRN], [https://www.uniprot.org/uniprot/P21675 TAF1], [https://www.uniprot.org/uniprot/O14976 GAK], [https://www.uniprot.org/uniprot/Q9Y5W5 WIF1].  
+
+I added the gprofiler outputs and plots as a direct query link in my document because we had nearly the same results. The only difference was the number of hits for the plots, which can be explained by the thresholded analysis methods that I was using, and the gprofilers input. The links can be found in the html document, in their respective sections. 
 
 In closing, I would like to say that more samples would have really been interesting to see, especially see if the heatmap colour pattern was more than a coincidence, as even though there are 6 samples for MDD and control, the authors themselves have mentioned that more samples could have lead to a stronger conclusion. 
 
