@@ -3,23 +3,60 @@ The objective goal of this project is to continue with gene analysis while also 
 
 <div class="time-estimate">
 Time est.: 8 h <br/>
-Time used:  h <br/>
+Time used:  20h <br/>
 Date started: 2022/04/13
-Date completed: 2022/04/
+Date completed: 2022/04/20
 </div>
 
 =Activates & Tasks=
 Here is the link to the page with the tasks and outlines for this [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233 assignment]. 
 
+The procedure and general skeletal structure for this assignment are as follows:
+#Use non-thresholded analysis to determine pathways and genes of interest
+#This will lead them to be sorted by rank
+#Sort genes by order by their most positive to most negative enrichment ranks.  
+#Extrapolate ideas and data from this enrichment data and compare them to assignment 2
+#Visualize the map interactions on Cytoscape.
+#Interpret results and find links to other datasets. 
 
 Here is the link to the dataset for this assignment that the analysis was performed on; [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193417 GSE193417], with the accompanying paper titled '''Lower Levels of GABAergic Function Markers in Corticotropin-Releasing Hormone-Expressing Neurons in the sgACC of Human Subjects With Depression''' of which can be found here at this link on [https://www.frontiersin.org/articles/10.3389/fpsyt.2022.827972/full here] and its respective DOI: [ https://doi.org/10.3389/fpsyt.2022.827972 10.1016/j.jbc.2022.101652]. 
 
 =Progress & Notes=
-
-
+I decided to make all the important information to be easily accessible in terms of code and data objects, saved the necessary files, in a common directory so that in the case that I need to make changes or do something differently I do not have to go through multiple files to make the changes. While I understand that this separation and depending on other notebooks as a child, is important, there isn't enough code here for me to really justify separating it up. Maybe if each component of the analysis was extremely meticulous and I had done the best fit model for each individual data type or had done things that would take up an exorbitant amount of time, but in cases like this where everything is already set up, it's just significantly easier. In this case it turned out to be a lot more of a benefit than a hindrance as a lot of the lecture code 
 
 =Conclusion, Outlook, & Discussion=
 
 =References= 
 
-#Note that this is written in Markdown because it makes it easier to CV the template to Mediawiki edited pages. 
+
+1. Bonnin, S. (2022). 19.11 Volcano plots | Introduction to R. Biocorecrg.github.io. Retrieved 13 April 2022, from https://biocorecrg.github.io/CRG_RIntroduction/volcano-plots.html.
+
+2. Cotter, D., Mackay, D., Landau, S., Kerwin, R., & Everall, I. (2001). Reduced Glial Cell Density and Neuronal Size in the Anterior Cingulate Cortex in Major Depressive Disorder. Archives Of General Psychiatry, 58(6), 545. https://doi.org/10.1001/archpsyc.58.6.545
+
+3. Differential Expression with Limma-Voom. Ucdavis-bioinformatics-training.github.io. (2022). Retrieved 13 April 2022, from https://ucdavis-bioinformatics-training.github.io/2018-June-RNA-Seq-Workshop/thursday/DE.html.
+
+4. Duan, E. (2022). R|Py notes: Volcano plots with ggplot2. R|Py notes. Retrieved 13 April 2022, from https://erikaduan.github.io/posts/2021-01-02-volcano-plots-with-ggplot2/.
+
+5. Falcon, S., & Gentleman, R. (2006). Using GOstats to test gene lists for GO term association. Bioinformatics, 23(2), 257-258. https://doi.org/10.1093/bioinformatics/btl567
+
+6. Geistlinger, L., Csaba, G., Santarelli, M., Ramos, M., Schiffer, L., Turaga, N., Law, C., Davis, S., Carey, V., Morgan, M., Zimmer, R., & Waldron, L. (2021). Toward a gold standard for benchmarking gene set enrichment analysis. Briefings in bioinformatics, 22(1), 545–556. https://doi.org/10.1093/bib/bbz158
+
+7. Huang, D., Sherman, B., & Lempicki, R. (2008). Bioinformatics enrichment tools: paths toward the comprehensive functional analysis of large gene lists. Nucleic Acids Research, 37(1), 1-13. https://doi.org/10.1093/nar/gkn923
+
+8. Lin, L., & Sibille, E. (2013). Reduced brain somatostatin in mood disorders: a common pathophysiological substrate and drug target?. Frontiers In Pharmacology, 4. https://doi.org/10.3389/fphar.2013.00110
+
+9. Oh, H., Newton, D., Lewis, D., & Sibille, E. (2022). Lower Levels of GABAergic Function Markers in Corticotropin-Releasing Hormone-Expressing Neurons in the sgACC of Human Subjects With Depression. Frontiers In Psychiatry, 13. https://doi.org/10.3389/fpsyt.2022.827972
+
+10. Peng, R. (2022). R Programming for Data Science. Bookdown.org. Retrieved 13 April 2022, from https://bookdown.org/rdpeng/rprogdatascience/.
+
+11. Shelton, R., Claiborne, J., Sidoryk-Wegrzynowicz, M., Reddy, R., Aschner, M., Lewis, D., & Mirnics, K. (2010). Altered expression of genes involved in inflammation and apoptosis in frontal cortex in major depression. Molecular Psychiatry, 16(7), 751-762. https://doi.org/10.1038/mp.2010.52
+
+12. Steipe, B., & Isserlin, R. (2022). BCB420 - Computational System Biology. Bcb420-2022.github.io. Retrieved 13 April 2022, from https://bcb420-2022.github.io/General_course_prep/index.html#attributions.
+
+13. Steipe, B., & Isserlin, R. (2022). BCB420 - Computational System Biology. Bcb420-2022.github.io. Retrieved 13 April 2022, from https://bcb420-2022.github.io/R_basics/.
+
+14. Steipe, B., & Isserlin, R. (2022). BCB420 - Computational System Biology. Bcb420-2022.github.io. Retrieved 13 April 2022, from https://bcb420-2022.github.io/Bioinfo_Basics/.
+
+15. Lecture modules: https://q.utoronto.ca/courses/248455/modules
+
+16. Uku Raudvere, Liis Kolberg, Ivan Kuzmin, Tambet Arak, Priit Adler, Hedi Peterson, Jaak Vilo: g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update) Nucleic Acids Research 2019; doi:10.1093/nar/gkz369 [PDF].
