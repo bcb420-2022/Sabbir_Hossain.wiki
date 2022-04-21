@@ -13,7 +13,7 @@ __NOTOC__
 ==Assignments==
 Assignment 1 - [https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-Assignment-%231:---Data-set-selection-and-initial-Processing Data set selection and initial Processing] <br>
 Assignment 2 - [https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-Assignment-%232:--Differential-Gene-expression-and-Preliminary-ORA Differential Gene expression and Preliminary ORA] <br>
-Assignment 3 - [https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-Assignment-%233:--Data-set-Pathway-and-Network-Analysis Data set Pathway and Network Analysis]
+Assignment 3 - [https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-Assignment-%233:--Dataset-Pathway-and-Network-Analysis Data set Pathway and Network Analysis] <br>
 
 ==Resources==
 
