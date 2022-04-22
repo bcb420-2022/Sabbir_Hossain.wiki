@@ -8,9 +8,9 @@ __NOTOC__
 ==Journals Entries==
 [https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-1:-Account-Set-Up-&-Getting-Started Journal Entry 1: Account Set Up & Getting Started] <br>
 [https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-2:-Docker-Setup Journal Entry 2: Docker Set Up] <br>
-[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-3:-Homework-Assignment-:--Annotation-sources Annotation-sources] <br>
-[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-4:-Homework-Assignment-:-G:Profiler G:Profiler] <br>
-[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-5:--Homework-Assignment-:-GSEA GSEA]
+[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-3:-Homework-Assignment-:--Annotation-sources Journal Entry 3: Annotation-sources] <br>
+[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-4:-Homework-Assignment-:-G:Profiler Journal Entry 4: G:Profiler] <br>
+[https://github.com/bcb420-2022/Sabbir_Hossain/wiki/Journal-Entry-5:--Homework-Assignment-:-GSEA Journal Entry 5: GSEA]
 
 
 ==Assignments==
