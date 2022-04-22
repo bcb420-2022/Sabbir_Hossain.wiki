@@ -30,11 +30,12 @@ Learning GESA application and how to get the correct files was slightly more dif
 
 We then made network maps, and visualize it using cytoscape using the na_pos and na_neg, .rnk file, and the .gmt file for mapping the pathways. This will tell us what pathways and what genes are mostly related in this dataset. This part was quite difficult for me, as I could not get the data to play well. It was extremely weird that when I would set the FDR value to 0.01, I would get 0 hits. I am not sure why this was the case at all. So, I left my FDR rate at .9, now I know this is really not the correct way to do this, but without it, I would not have had anything at all to visualize, and analyze. This gave me 371 nodes, with coincides with the number of total hits from the GESA analysis we had earlier. Both of these are noted in the journal. To get the information to load incorrectly, I had to use the CLI arguments, to select the files and commands. This was the only way that I was able to load the data and generate network maps. However, after I had the initialized data set loaded in, I was able to make the maps, annotate them etc. With relative ease.  
 
-Lastly came the analysis, and interpretation portion of the assignment, which essentially reiterated the fact that there were some gene interactions, and their causation. 
+Lastly came the analysis, and interpretation portion of the assignment, which essentially reiterated the fact that there were some gene interactions, and their causation. Since this was a non-thresholded gene analysis, we did not cross off values or genes arbitrarily, and it was mostly determined by the p values and ranks as well as their ordering of the genes based on calculated values. This order of the genes was very similar to the thresholded analysis that we did in A2. 
+
+To talk about some problems that I had, it was mostly learning how to use GSEA and Cytoscape because it was all new, and I could not see the results of my changes for a graph or a geneset until minutes later, which lead to a lot of frustration. Waiting to see my results really demotivated me into just trying new things and randomly experimenting as I usually do. In this case I meticulously researched methods and ideas before making any sudden changes to my map or gene set. 
 
 =Conclusion, Outlook, & Discussion=
-In conclusion, the idea 
-
+In conclusion, the idea that there was a strong correlation between the pathways and their constituents was supported in the paper. Though, it should be noted again for redundancy that we need more samples. This way any outlier data can be easily identified and normalized. In this assignment, I used the same analysis method as the authors of the paper. I got similar gene pathways and it matched up the number of genes that were also represented, based on [https://www.frontiersin.org/files/Articles/827972/fpsyt-13-827972-HTML/image_m/fpsyt-13-827972-t005.jpg table 5] of the paper. 
 
 =References= 
 1. Bonnin, S. (2022). 19.11 Volcano plots | Introduction to R. Biocorecrg.github.io. Retrieved 13 April 2022, from https://biocorecrg.github.io/CRG_RIntroduction/volcano-plots.html.
